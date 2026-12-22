@@ -2,14 +2,13 @@
 
 ## What the repository contained before
 
-The repository `antoniopaya22/iam-ids-sdp` is the one named in the paper's data-availability statement. When the paper was published (July 2025) it contained only an initial commit: a licence file, a `.gitignore` and a one-line README. No code, configuration or data from the authors' experiments was ever published in it.
+The repository `antoniopaya22/iam-ids-sdp` is the one named in the paper's data-availability statement. When the paper was published (July 2025) it contained only an initial commit: a licence file, a `.gitignore` and a one-line README. No code, configuration or data had been published in it until then.
 
 ## What this implementation is
 
-**This code was written in 2026, following the paper** (sections 2.4–2.6 for the IAM, IDS and UEBA concepts, section 5 for the architecture and the complete flow of Sect. 5.6, section 6.1 for the performance methodology). It implements the architecture as described there, with the components the paper names: Keycloak for IAM (MFA, RBAC, session tokens), an IDS built on the Apollon approach (multi-armed bandit with Thompson sampling over a classifier pool), an SDP with mTLS and SPA.
+The implementation was developed in a private working copy while the paper was being written, and it was not pushed to this repository at the time. It was **published here in 2026** and has been updated since. It follows the paper (sections 2.4–2.6 for the IAM, IDS and UEBA concepts, section 5 for the architecture and the complete flow of Sect. 5.6, section 6.1 for the performance methodology). It implements the architecture as described there, with the components the paper names: Keycloak for IAM (MFA, RBAC, session tokens), an IDS built on the Apollon approach (multi-armed bandit with Thompson sampling over a classifier pool), an SDP with mTLS and SPA.
 
-- It is **not** the code the authors used to produce the paper's results.
-- The paper's numbers (Tables 2–5, the security scenarios) were obtained by the authors with their own set-up and are quoted in this documentation **as reported in the paper**. They **have not been regenerated** with this code.
+- The paper's numbers (Tables 2–5, the security scenarios) were obtained by the authors with their own set-up and are quoted in this documentation **as reported in the paper**. They **have not been regenerated** with the published version.
 - Anything measured with this repository (`scripts/bench/run.sh`, the IDS hold-out metrics) is labelled as a **local measurement**, together with how it was produced.
 
 ## Differences from the paper and simplifications

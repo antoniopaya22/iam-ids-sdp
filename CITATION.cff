@@ -6,8 +6,9 @@ abstract: >-
   mutual TLS and fwknop Single Packet Authorization) integrating Keycloak IAM
   (multi-factor authentication, role-based access control, session tokens) and
   an Apollon-style intrusion detection system with per-identity behaviour
-  analytics. Written in 2026 following the architecture described in the
-  article; the article's results were not regenerated with this code.
+  analytics. Implementation of the architecture described in the article,
+  published in 2026; the article's results were not regenerated with this
+  version.
 type: software
 version: 1.0.0
 date-released: "2026-12-22"

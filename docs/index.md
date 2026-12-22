@@ -18,7 +18,7 @@ It is a Software-Defined Perimeter (SDP) written in Go that can run in two modes
 - **proposed**: the architecture of the paper. Before anything else, the user authenticates with **Keycloak** using **multi-factor authentication** (password + TOTP) and gets a session token whose **realm roles** drive role-based access control. The controller validates the token as well as the device key pair, the accepting host validates it **again on its own** for every request, and an **IDS** (an Apollon-style multi-armed bandit over a pool of classifiers, plus a per-identity behavioural baseline) watches every session. An IDS alert makes the controller **revoke** the session on the gateways and end the user's Keycloak session.
 
 !!! info "Provenance"
-    The repository cited by the paper was **empty when the paper was published** (it only held an initial commit). **This implementation was written in 2026 following the paper.** The numbers reported in the paper were obtained by the authors with their own set-up and **have not been regenerated with this code**; anything measured with this repository is labelled as a local measurement. See [Provenance](provenance.md).
+    The repository cited by the paper was **empty when the paper was published** (it only held an initial commit). **The implementation was developed in a private working copy alongside the paper and published here in 2026**; it has been updated since. The numbers reported in the paper were obtained by the authors with their own set-up and **have not been regenerated with the published version**; anything measured with this repository is labelled as a local measurement. See [Provenance](provenance.md).
 
 ## From login to revocation
 

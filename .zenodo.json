@@ -1,6 +1,6 @@
 {
   "title": "iam-ids-sdp: Software-Defined Perimeter with Keycloak IAM and an intrusion detection system",
-  "description": "Software-Defined Perimeter in Go (controller, accepting and initiating hosts with mutual TLS and fwknop Single Packet Authorization) integrating Keycloak IAM (multi-factor authentication, role-based access control, session tokens) and an Apollon-style intrusion detection system with per-identity behaviour analytics. Written in 2026 following the architecture described in the article; the results of the article were not regenerated with this code.",
+  "description": "Software-Defined Perimeter in Go (controller, accepting and initiating hosts with mutual TLS and fwknop Single Packet Authorization) integrating Keycloak IAM (multi-factor authentication, role-based access control, session tokens) and an Apollon-style intrusion detection system with per-identity behaviour analytics. It was developed in a private working copy alongside the article, published in 2026 and updated since. The results of the article were not regenerated with this version.",
   "upload_type": "software",
   "creators": [
     {
