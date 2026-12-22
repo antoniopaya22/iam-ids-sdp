@@ -9,6 +9,8 @@ abstract: >-
   analytics. Written in 2026 following the architecture described in the
   article; the article's results were not regenerated with this code.
 type: software
+version: 1.0.0
+date-released: "2026-12-22"
 license: MIT
 repository-code: "https://github.com/antoniopaya22/iam-ids-sdp"
 url: "https://antoniopaya22.github.io/iam-ids-sdp/"
@@ -16,14 +18,6 @@ authors:
   - family-names: "Payá González"
     given-names: "Antonio"
     orcid: "https://orcid.org/0000-0003-3733-3805"
-    affiliation: "University of Oviedo"
-  - family-names: "García-Díaz"
-    given-names: "Vicente"
-    orcid: "https://orcid.org/0000-0003-2037-8548"
-    affiliation: "University of Oviedo"
-  - family-names: "Gómez Gómez"
-    given-names: "Alberto"
-    orcid: "https://orcid.org/0000-0003-3570-4043"
     affiliation: "University of Oviedo"
 keywords:
   - software-defined perimeter
