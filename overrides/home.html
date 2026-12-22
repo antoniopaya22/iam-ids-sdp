@@ -61,7 +61,7 @@
         <ul class="lp-facts">
           <li><b>Published</b> in the International Journal of Information Security, 2025</li>
           <li><b>Two modes</b> traditional and proposed, same lab, same demo</li>
-          <li><b>Provenance</b> written in 2026 following the paper; its results were not regenerated with this code. <a href="{{ 'provenance/' | url }}">Details</a></li>
+          <li><b>Provenance</b> developed alongside the paper, published in 2026; its results were not regenerated with the published version. <a href="{{ 'provenance/' | url }}">Details</a></li>
         </ul>
       </div>
 
@@ -301,9 +301,10 @@
       <h2 class="lp-h2">Questions<i>.</i></h2>
       <div class="lp-faq__list">
         <details open><summary>Is this the code used in the paper's evaluation?</summary>
-          <p>No. The repository cited by the paper held only an initial commit when it was published.
-          This implementation was written in 2026 following the architecture the paper describes; the
-          paper's numbers were not regenerated with it. See <a href="{{ 'provenance/' | url }}">provenance</a>.</p></details>
+          <p>It comes from it. The implementation was developed in a private working copy while the
+          paper was written and published here in 2026; it has been updated since. The paper's numbers
+          were not regenerated with the published version. See
+          <a href="{{ 'provenance/' | url }}">provenance</a>.</p></details>
         <details><summary>Does it reproduce the paper's attack experiments?</summary>
           <p>No. The repository is defensive: authorization tests and one monitoring test that runs a
           standard benchmarking tool on a user's own session. The credential-theft and DoS scenarios are
