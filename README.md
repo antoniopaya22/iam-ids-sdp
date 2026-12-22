@@ -3,6 +3,7 @@
 [![Paper](https://img.shields.io/badge/IJIS_2025-10.1007%2Fs10207--025--01099--9-0E7490)](https://doi.org/10.1007/s10207-025-01099-9)
 [![CI](https://github.com/antoniopaya22/iam-ids-sdp/actions/workflows/ci.yml/badge.svg)](https://github.com/antoniopaya22/iam-ids-sdp/actions/workflows/ci.yml)
 [![Docs](https://github.com/antoniopaya22/iam-ids-sdp/actions/workflows/docs.yml/badge.svg)](https://antoniopaya22.github.io/iam-ids-sdp/)
+[![Zenodo](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25534807-1682D4)](https://doi.org/10.5281/zenodo.25534807)
 [![License: MIT](https://img.shields.io/github/license/antoniopaya22/iam-ids-sdp?color=green)](LICENSE)
 
 Companion implementation of **[Enhancing software-defined perimeters with integrated identity solutions and threat detection for robust zero trust security](https://doi.org/10.1007/s10207-025-01099-9)** (*International Journal of Information Security* 24, 178, 2025). A Software-Defined Perimeter in Go (controller, accepting host, initiating host; mutual TLS and fwknop Single Packet Authorization) that runs in **traditional** mode (device key pairs only) or in the paper's **proposed** mode: users authenticate with **Keycloak** using **MFA** (password + TOTP), realm roles drive **RBAC** at the controller *and* at every accepting host, which validates each token on its own, and an **IDS** (Apollon-style multi-armed bandit over a classifier pool plus a per-identity behavioural baseline) watches every session and makes the controller **revoke** it (gateways and Keycloak) when it deviates.
@@ -85,6 +86,9 @@ If you use this work, please cite the article (see also [`CITATION.cff`](CITATIO
   doi     = {10.1007/s10207-025-01099-9}
 }
 ```
+
+To cite the software itself, use its Zenodo DOI, which always points to the latest version:
+[10.5281/zenodo.25534807](https://doi.org/10.5281/zenodo.25534807).
 
 ## License
 
