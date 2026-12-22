@@ -1,7 +1,8 @@
 ---
 template: home.html
 title: iam-ids-sdp
-description: Software-Defined Perimeter with Keycloak IAM (MFA, RBAC, session tokens) and an Apollon-style IDS with per-identity behaviour analytics. Implementation following the IJIS 2025 article.
+seo_title: "iam-ids-sdp: Zero Trust with Keycloak, MFA and IDS"
+description: "Software-Defined Perimeter with Keycloak identity (MFA, RBAC) and an intrusion detector with per-identity behaviour analytics. Follows IJIS 2025."
 hide:
   - navigation
   - toc

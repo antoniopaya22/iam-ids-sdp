@@ -4,7 +4,10 @@ site_url: https://antoniopaya22.github.io/iam-ids-sdp/
 repo_url: https://github.com/antoniopaya22/iam-ids-sdp
 repo_name: antoniopaya22/iam-ids-sdp
 edit_uri: edit/main/docs/
-copyright: Copyright &copy; Antonio Payá González and contributors
+copyright: Copyright &copy; <a href="https://antoniopaya22.github.io/">Antonio Payá González</a> and contributors
+
+hooks:
+  - overrides/seo.py
 
 theme:
   name: material
